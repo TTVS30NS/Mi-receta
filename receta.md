@@ -17,7 +17,7 @@
   - Sal y pimienta al gusto.
 
 - **Para el arroz y las verduras:**
-  - 2 tazas de arroz blanco de grano largo.
+  - 2 tazas de arroz blanco de grano largo
   - 3 ½ tazas del caldo de pollo reservado.
   - 1 cucharada de aceite vegetal o de oliva.
   - 1 cucharadita de achiote en polvo (o colorador/azafrán).
