@@ -16,6 +16,7 @@ Para preparar una limonada de cereza, sigue estos pasos:
 
 2. Preparación:
 * Exprime el jugo de los 4 limones en un recipiente grande. Reserva el zumo.
+* En un recipiente aparte, disuelve el azúcar en el agua hirviendo. Añade el zumo de limón y deja que hierva durante 5 minutos, revolviendo constantemente.
 
 Se sirve fría, generalmente en un vaso transparente con hielo, rodajas de limón y algunas cerezas para decorar.
 
