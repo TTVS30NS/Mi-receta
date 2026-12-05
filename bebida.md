@@ -3,6 +3,20 @@
 
 La limonada de cereza es una bebida refrescante, dulce y ligeramente ácida, ideal para disfrutar en días calurosos. Tiene un color rojo o rosado intenso gracias a las cerezas, acompañado de un delicioso aroma cítrico.
 
+2. Receta de la bebida
+Para preparar una limonada de cereza, sigue estos pasos:
+
+1. Ingredientes:
+* 1 litro de agua
+* 4 limones
+* 1 taza de azúcar (o 2 cucharadas de azúcar moreno)
+* 1 taza de cerezas frescas o enlatadas
+* Hielo al gusto
+* Rodajas de limón para decorar
+
+2. Preparación:
+* Exprime el jugo de los 4 limones en un recipiente grande. Reserva el zumo.
+
 Se sirve fría, generalmente en un vaso transparente con hielo, rodajas de limón y algunas cerezas para decorar.
 
 Su sabor combina la acidez natural del limón con el dulzor de las cerezas, creando una bebida deliciosa y refrescante.
